@@ -1,0 +1,4 @@
+## Blog Links
+- [Allison Ye](http://www.allisonye.com/itp/?cat=34)
+- [Constantine Koumoussis](http://www.constantinekoumoussis.com/remix)
+- [Karl Ward](http://karlward.com/tag/this-is-the-remix/)
