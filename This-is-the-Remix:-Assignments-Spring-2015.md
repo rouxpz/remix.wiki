@@ -4,3 +4,4 @@
 - [Karl Ward](http://karlward.com/tag/this-is-the-remix/)
 - [Matt Goral](http://www.mattgoral.tv)
 - [Tessa Ndiaye](https://tessandiaye.wordpress.com/)
+- [Ross Goodwin](http://www.thehypertext.com/category/spring-2015/remix/)
