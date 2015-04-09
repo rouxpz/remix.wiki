@@ -9,3 +9,4 @@
 - [Sweta Mohapatra] (http://teletechnophiliac.com/blog?tag=This%20is%20the%20Remix)
 - [Renata Kuba] (http://www.renatakuba.com/?cat=10)
 - [Gene Han] (http://thisisremixbygetarobo.tumblr.com/)
+- [Michael Simon] (http://michael4uandme.tumblr.com/post/115959341256/a-few-years-ago-as-i-was-walking-out-of-lpr-after)
