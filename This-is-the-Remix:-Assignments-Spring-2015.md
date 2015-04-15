@@ -1,3 +1,16 @@
+## Video Remix Assignment Links
+- Allison:
+- Constantine:
+- Gene:
+- Karl:
+- Matt:
+- Michael:
+- Renata:
+- Ross:
+- Sweta:
+- Tessa:
+- Xiaolong:
+
 ## Blog Links
 - [Allison Ye](http://www.allisonye.com/itp/?cat=34)
 - [Constantine Koumoussis](http://www.constantinekoumoussis.com/remix)
