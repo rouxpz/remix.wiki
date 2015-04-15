@@ -5,7 +5,7 @@
 - Karl:
 - Matt:
 - Michael:
-- Renata: (http://www.renatakuba.com/?p=282)
+- Renata: [Friends.HIMYM](http://www.renatakuba.com/?p=282)
 - Ross:
 - Sweta:
 - Tessa:
