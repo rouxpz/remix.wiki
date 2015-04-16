@@ -7,7 +7,7 @@
 - Michael:
 - Renata: [Friends.HIMYM](http://www.renatakuba.com/?p=282)
 - Ross:
-- Sweta:
+- Sweta: [Heartproof](http://www.teletechnophiliac.com/blog/2015/4/heartproof-mashup-using-echo-nest-apihtml)
 - Tessa:
 - Xiaolong:
 
