@@ -1,6 +1,6 @@
 ## Video Remix Assignment Links
 - Allison:
-- Constantine:
+- Constantine: [Video Assignment] (http://www.constantinekoumoussis.com/remix/)
 - Gene:
 - Karl:
 - Matt:
