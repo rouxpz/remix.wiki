@@ -1,5 +1,5 @@
 ## Video Remix Assignment Links
-- Allison:
+- Allison: [hot now] (http://www.allisonye.com/itp/?p=603)
 - Constantine: [Video Assignment] (http://www.constantinekoumoussis.com/remix/)
 - Gene:
 - Karl: [Budapest] (http://karlward.com/works/budapest)
