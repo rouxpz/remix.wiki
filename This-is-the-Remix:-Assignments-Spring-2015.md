@@ -8,7 +8,7 @@
 - Renata: [Friends.HIMYM](http://www.renatakuba.com/?p=282)
 - Ross: [Poetizer+PoemReader v2](https://vimeo.com/122674349)
 - Sweta: [Heartproof](http://www.teletechnophiliac.com/blog/2015/4/heartproof-mashup-using-echo-nest-apihtml)
-- Tessa:
+- Tessa: [When Kendrick meets Misty](https://vimeo.com/125581646)
 - Xiaolong: [Foreign Language + Bugatti](https://vimeo.com/125194749)
 
 ## Blog Links
