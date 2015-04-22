@@ -1,7 +1,7 @@
 ## Video Remix Assignment Links
 - Allison: [hot now] (http://www.allisonye.com/itp/?p=603)
 - Constantine: [Video Assignment] (http://www.constantinekoumoussis.com/remix/)
-- Gene:
+- Gene: [MotherFucker] (https://vimeo.com/125668064)
 - Karl: [Budapest] (http://karlward.com/works/budapest)
 - Matt:
 - Michael: [Meet Me in Cortlandt Alley in 10] (https://youtu.be/k6LjPqMPUzM)
